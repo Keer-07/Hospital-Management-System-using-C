@@ -3,7 +3,6 @@
 A console-based Hospital Management System developed using the C programming language.  
 This project helps manage patients, appointments, doctor access, and prescription records efficiently through a simple menu-driven interface.
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # 📌 Project Overview
 
@@ -23,11 +22,9 @@ The project demonstrates the use of:
 - Conditional statements
 - String handling in C
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # ✨ Features
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## 👤 Patient Management
 - Add new patient records
@@ -39,7 +36,6 @@ The project demonstrates the use of:
   - Phone Number
 - View all registered patients
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## 📅 Appointment Management
 - Book appointments for patients
@@ -51,13 +47,11 @@ The project demonstrates the use of:
   - Time
 - View all booked appointments
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## 🔐 Doctor Login System
 - Secure doctor login authentication
 - Password-protected access to doctor features
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## 💊 Prescription Management
 Doctors can:
@@ -69,7 +63,6 @@ Doctors can:
   - Date
 - View complete prescription history
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # 🛠️ Technologies Used
 
@@ -79,7 +72,6 @@ Doctors can:
 - Functions
 - Standard C Libraries
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # 📚 Required Libraries
 
@@ -88,7 +80,6 @@ The project uses only standard C libraries:
 #include <stdlib.h>
 #include <string.h>
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # ▶️ How to Run the Program
 
@@ -110,7 +101,6 @@ For Linux/macOS:
 ./medical_system
 ```
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
  
 ## 🖥️ Main Menu
 1. Add Patient
@@ -129,7 +119,6 @@ After successful login:
 ## 🔑 Default Doctor Password
 12345
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## 🎯 Learning Outcomes
 
@@ -141,7 +130,6 @@ After successful login:
 -User authentication basics
 -Data organization techniques
 
----
 
 ## 🚀 Future Improvements
 
@@ -152,15 +140,13 @@ After successful login:
 -Better password encryption
 -GUI-based hospital management system
 
----
 
 ## 📖 Project Type
 
 First Semester Mini Project
 (Console-Based Application)
 
----
 
 ## 👨‍💻 Author
 
-Developed by keerthana as a beginner-level C programming project for learning and academic purposes.
+Developed by Keerthana K as a beginner-level C programming project for learning and academic purposes.
