@@ -72,13 +72,12 @@ Doctors can:
 - Functions
 - Standard C Libraries
 
-
-# 📚 Required Libraries
+## 📚 Required Libraries
 
 The project uses only standard C libraries:
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
+- #include <stdio.h>
+- #include <stdlib.h>
+- #include <string.h>
 
 
 # ▶️ How to Run the Program
@@ -101,6 +100,8 @@ For Linux/macOS:
 ./medical_system
 ```
 
+
+# Options 
  
 ## 🖥️ Main Menu
 1. Add Patient
@@ -120,25 +121,27 @@ After successful login:
 12345
 
 
+# Summary
+
 ## 🎯 Learning Outcomes
 
 ### Through this project, I learned:
--Menu-driven programming
--Structure handling in C
--Managing multiple records using arrays
--Function-based program design
--User authentication basics
--Data organization techniques
+- Menu-driven programming
+- Structure handling in C
+- Managing multiple records using arrays
+- Function-based program design
+- User authentication basics
+- Data organization techniques
 
 
 ## 🚀 Future Improvements
 
--File handling for permanent data storage
--Search patient by ID
--Delete or update records
--Multiple doctor accounts
--Better password encryption
--GUI-based hospital management system
+- File handling for permanent data storage
+- Search patient by ID
+- Delete or update records
+- Multiple doctor accounts
+- Better password encryption
+- GUI-based hospital management system
 
 
 ## 📖 Project Type
